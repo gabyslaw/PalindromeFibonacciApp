@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PalindromeFibonacciApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6fe4959ea493517b3461e74e9e253e0c0505f2c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17a46e2777f418cf48fe183fe137e6347148982e")]
 [assembly: System.Reflection.AssemblyProductAttribute("PalindromeFibonacciApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PalindromeFibonacciApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
